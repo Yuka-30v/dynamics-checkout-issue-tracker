@@ -112,3 +112,4 @@ To try it: import the managed solution into a Dataverse environment that has the
 ## Related
 
 - Salesforce version: [salesforce-checkout-case-desk](https://github.com/Yuka-30v/salesforce-checkout-case-desk)
+- Comparison of the two builds: [COMPARISON.md](https://github.com/Yuka-30v/salesforce-checkout-case-desk/blob/main/docs/COMPARISON.md)
